@@ -1,4 +1,4 @@
 Name: Uswa Ali
-Student Id: f2024105122
-favorit programming language: PYTHON 
-Future goal:software Engineer
+Student Id: F2024105122
+favorit programming language: PYTHON and C++.
+Future goal:software Engineer.
